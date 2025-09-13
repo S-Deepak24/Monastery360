@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Primary Colors */
+    --color-primary: #D4A574; /* warm monastery gold */
+    --color-primary-foreground: #2C1810; /* deep brown */
+    
+    /* Secondary Colors */
+    --color-secondary: #8B4513; /* rich earth brown */
+    --color-secondary-foreground: #FAF7F2; /* warm off-white */
+    
+    /* Accent Colors */
+    --color-accent: #FF6B35; /* saffron orange */
+    --color-accent-foreground: #FAF7F2; /* warm off-white */
+    
+    /* Background Colors */
+    --color-background: #FAF7F2; /* warm off-white */
+    --color-foreground: #2C1810; /* deep brown */
+    
+    /* Surface Colors */
+    --color-card: #F0EDE6; /* subtle beige */
+    --color-card-foreground: #2C1810; /* deep brown */
+    --color-popover: #F0EDE6; /* subtle beige */
+    --color-popover-foreground: #2C1810; /* deep brown */
+    
+    /* Muted Colors */
+    --color-muted: #F0EDE6; /* subtle beige */
+    --color-muted-foreground: #6B5B4F; /* medium brown */
+    
+    /* Border and Input */
+    --color-border: #E6A532; /* mindful amber at 20% opacity */
+    --color-input: #F0EDE6; /* subtle beige */
+    --color-ring: #D4A574; /* warm monastery gold */
+    
+    /* Status Colors */
+    --color-success: #7FB069; /* natural green */
+    --color-success-foreground: #FAF7F2; /* warm off-white */
+    --color-warning: #E6A532; /* mindful amber */
+    --color-warning-foreground: #2C1810; /* deep brown */
+    --color-error: #C85A54; /* compassionate red */
+    --color-error-foreground: #FAF7F2; /* warm off-white */
+    --color-destructive: #C85A54; /* compassionate red */
+    --color-destructive-foreground: #FAF7F2; /* warm off-white */
+    
+    /* Typography */
+    --font-heading: 'Crimson Text', serif;
+    --font-body: 'Inter', sans-serif;
+    
+    /* Spacing */
+    --spacing-base: 8px;
+    
+    /* Shadows */
+    --shadow-monastery: 0 4px 20px rgba(44, 24, 16, 0.08);
+    --shadow-elevation: 0 8px 24px rgba(0, 0, 0, 0.12);
+    
+    /* Border Radius */
+    --radius: 4px;
+  }
+  
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+    line-height: 1.8;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    line-height: 1.4;
+  }
+}
+
+@layer components {
+  .monastery-shadow {
+    box-shadow: var(--shadow-monastery);
+  }
+  
+  .elevation-shadow {
+    box-shadow: var(--shadow-elevation);
+  }
+  
+  .sacred-border {
+    border: 1px solid var(--color-primary);
+  }
+  
+  .contemplative-spacing {
+    padding: calc(var(--spacing-base) * 3) calc(var(--spacing-base) * 2);
+  }
+  
+  .golden-ratio-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.618fr;
+    gap: calc(var(--spacing-base) * 4);
+  }
+  
+  .monastery-transition {
+    transition: all 0.3s ease-out;
+  }
+  
+  .hover-elevation:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-elevation);
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
